@@ -78,12 +78,12 @@ html, body {
 }
 
 .speech-bubble {
-  font-size: 1.4vh;
+  font-size: 1.6vh;
   padding: 4px 8px;
   border: 2px solid #00ffee;
   background: rgba(0,0,0,0.8);
   color: #00ffee;
-  border-radius: 6px;
+  border-radius: 7px;
 }
 
 /* ===============================

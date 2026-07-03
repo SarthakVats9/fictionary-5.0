@@ -68,7 +68,7 @@ const Home = () => {
   const timeoutDate = useMemo(() => gameLive.date, [gameLive]);
 
   useEffect(() => {
-    const t = setTimeout(() => setDialogue("Let's Begin!"), 1500);
+    const t = setTimeout(() => setDialogue("Let's Begin!"), 2000);
     return () => clearTimeout(t);
   }, []);
 
